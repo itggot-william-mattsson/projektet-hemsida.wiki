@@ -1,8 +1,10 @@
 2 Februari 2018
 **Vad har jag gjort idag?**
 Fortsatt att utveckla min sida. Idag har det gått väldigt bra. Jag lärde mig väldigt mycket om genomgången för hur man gör menyer etc.
+
 **Vad har du lärt dig/vad var svårt?**
 Det som har varit svårt är att få mina menyer att ha den storleken jag vill ha och fungera på det sättet. När jag väl listade ut det så gick lektionen mot sitt slut.
+
 **Vad ska du göra nästa gång?**
 Jag skall fortsätta med min sida. Lägga mycket fokus på menyerna och få dem att funka korrekt.
 
