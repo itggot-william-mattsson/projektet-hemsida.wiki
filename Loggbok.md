@@ -3,7 +3,7 @@
 **Vad har jag gjort idag?**
 Idag har gjort väldigt mycket på min sida. Jag har fixat ett mer riktigt färgschema, lagt till en user page, lagt till en hem knapp inne på user sidan, länkat html-sidor så att man kan klicka i menyn(dock tyvärr inte klara). jag fixade även media query så att hemsidan funkar i telefonläge.
 
-**Vad har jag lärt dig/vad var svårt?
+**Vad har jag lärt dig/vad var svårt?**
 Det som jag uppfattat svårt har varit att få min meny att ligga på stället där jag vill, funka som jag vill och se ut som jag vill. Det är första gången jag bekantar mig med js så det var kul och lärorikt.
 
 **Vad ska jag göra nästa gång?**
