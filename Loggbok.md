@@ -30,7 +30,7 @@ Det svåra har varit att få min meny att funka. Det var lite svårt med js i oc
 **Vad ska jag göra nästa gång?**
 Fortsätta jobba med min meny. Eventuellt kanske lägga till lite länkar i min meny om jag får den att funka.
 
-2 Februari 2018
+5:e Februari 2018
 
 **Vad har jag gjort idag?**
 Fortsatt att utveckla min sida. Idag har det gått väldigt bra. Jag lärde mig väldigt mycket om genomgången för hur man gör menyer etc.
